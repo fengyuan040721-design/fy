@@ -1,0 +1,8 @@
+*
+!/.gitignore
+!/README.md
+!/LICENSE
+!/ARCHITECTURE.md
+!/SECURITY.md
+!/bridge.py
+!/test_bridge.py
